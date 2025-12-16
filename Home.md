@@ -1,7 +1,7 @@
 # **Bienvenidos a la wiki de ISO25-ISO2-BC5-Testing-P2!**
    <img width="708" height="152" alt="image" src="https://github.com/user-attachments/assets/fd813529-b066-49db-8b4e-89f41cd87e25" />
 
-**## 📖Historia**
+# **## 📖Historia**
 
 2025/26
 
@@ -15,7 +15,7 @@ Pareja Mariam y Manuel
 A continuación se incluyen los enlaces directos a los elementos más relevantes del proceso de testing.
 Todos los documentos y resultados se encuentran en la rama master del repositorio.
 
-**📊 Informe de Cobertura (JaCoCo)**
+## # **📊 Informe de Cobertura (JaCoCo)**
 📁 Informe HTML de cobertura (principal)
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/index.html
 Informe visual generado por JaCoCo donde se puede comprobar la cobertura de líneas, métodos y ramas del código.
