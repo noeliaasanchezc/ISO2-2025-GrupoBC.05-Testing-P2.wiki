@@ -32,15 +32,15 @@ Resumen numérico de los resultados de cobertura obtenidos.
 Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado.
 
 ## 📁 Código Analizado y Probado
-###  Clase principal del sistema
+### 📄Clase principal del sistema
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/src/main/java/com/tarifa/TarifaAerea.java  
 Clase principal sobre la que se han diseñado y aplicado las pruebas unitarias.
 
-## **📄 Clase de pruebas unitarias (JUnit)**
+### 📄 Clase de pruebas unitarias (JUnit)
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/src/test/java/com/tarifa/TarifaAereaTest.java   
 Implementación de las pruebas unitarias que validan el comportamiento de la clase principal.
 
-## **📁 Directorio completo de tests**
+### 📁 Directorio completo de tests
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/src/test/java/com/tarifa  
 Contiene todas las pruebas unitarias desarrolladas para el proyecto.
 
