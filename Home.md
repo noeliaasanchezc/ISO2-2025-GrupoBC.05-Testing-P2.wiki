@@ -1,7 +1,7 @@
 # **Bienvenidos a la wiki de ISO25-ISO2-BC5-Testing-P2!**
    <img width="708" height="152" alt="image" src="https://github.com/user-attachments/assets/fd813529-b066-49db-8b4e-89f41cd87e25" />
 
-## 📖Historia
+**## 📖Historia**
 
 2025/26
 
@@ -15,20 +15,20 @@ Pareja Mariam y Manuel
 A continuación se incluyen los enlaces directos a los elementos más relevantes del proceso de testing.
 Todos los documentos y resultados se encuentran en la rama master del repositorio.
 
-📊 Informe de Cobertura (JaCoCo)
+**📊 Informe de Cobertura (JaCoCo)**
 📁 Informe HTML de cobertura (principal)
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/index.html
 Informe visual generado por JaCoCo donde se puede comprobar la cobertura de líneas, métodos y ramas del código.
 
-📄 Informe XML de JaCoCo
+**📄 Informe XML de JaCoCo**
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/jacoco.xml
 Archivo utilizado para análisis automático de la cobertura.
 
-📄 Informe CSV de JaCoCo
+**📄 Informe CSV de JaCoCo**
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/jacoco.csv
 Resumen numérico de los resultados de cobertura obtenidos.
 
-🧪 Resultados de las Pruebas Unitarias
+**🧪 Resultados de las Pruebas Unitarias**
 📁 Informes de ejecución (Maven Surefire)
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/surefire-reports
 Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado.
@@ -37,26 +37,26 @@ Contiene los informes generados tras la ejecución de las pruebas unitarias, mos
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/main/java/RecomendadorActividades.java
 Clase principal sobre la que se han diseñado y aplicado las pruebas unitarias.
 
-📄 Clase de pruebas unitarias (JUnit)
+**📄 Clase de pruebas unitarias (JUnit)**
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/test/java/com/grupoBC05/testing/RecomendadorActividadesTest.java
 Implementación de las pruebas unitarias que validan el comportamiento de la clase principal.
 
-📁 Directorio completo de tests
+**📁 Directorio completo de tests**
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/test/java/com/grupoBC05/testing
 Contiene todas las pruebas unitarias desarrolladas para el proyecto.
 
-⚙️ Configuración del Testing
+**⚙️ Configuración del Testing**
 📄 Archivo de configuración Maven (pom.xml)
 👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/pom.xml
 Incluye la configuración de las herramientas de testing utilizadas:
 Maven Surefire Plugin
 JaCoCo Maven Plugin
-📈 Análisis de Resultados
+**📈 Análisis de Resultados**
 El informe de JaCoCo muestra un nivel adecuado de cobertura sobre las clases principales del proyecto, permitiendo verificar que los métodos más relevantes han sido correctamente probados.
 
 Las pruebas unitarias se han ejecutado sin errores, lo que indica un comportamiento correcto del sistema según los casos de prueba definidos.
 
-🧪 Parte Testing
+**🧪 Parte Testing**
 En esta sección se recoge todo el trabajo relacionado con la verificación y validación del software desarrollado en la Práctica 3 de Ingeniería del Software II.
 
 Se han aplicado pruebas unitarias automáticas utilizando JUnit 5, junto con herramientas de análisis de cobertura (JaCoCo) y ejecución de pruebas (Maven Surefire), con el objetivo de garantizar la corrección del código y medir el grado de cobertura alcanzado.
