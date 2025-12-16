@@ -2,14 +2,18 @@
    <img width="708" height="152" alt="image" src="https://github.com/user-attachments/assets/fd813529-b066-49db-8b4e-89f41cd87e25" />
 
 ## 📖Historia
+
 2025/26
+
 Ingeniería del Software II
+
 UCLM – Escuela Superior de Informática - Grupo BC5
+
 Pareja Mariam y Manuel
 
-🔗 Enlaces a Documentos (rama develop)
+##🔗 Enlaces a Documentos (rama master)
 A continuación se incluyen los enlaces directos a los elementos más relevantes del proceso de testing.
-Todos los documentos y resultados se encuentran en la rama develop del repositorio.
+Todos los documentos y resultados se encuentran en la rama master del repositorio.
 
 📊 Informe de Cobertura (JaCoCo)
 📁 Informe HTML de cobertura (principal)
