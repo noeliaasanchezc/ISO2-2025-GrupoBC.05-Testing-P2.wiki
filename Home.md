@@ -7,7 +7,7 @@
 
 UCLM – Escuela Superior de Informática - Grupo BC5
 
-Pareja 3: Mariam Tamayo Sánchez y Manuel Martín-Tembleque García-Serrano.
+Pareja 3: Mariam Tamayo Sánchez y Manuel Martín Tembleque 
 
 # **🔗 Enlaces a Documentos (rama main)**
 A continuación se incluyen los enlaces directos a los elementos más relevantes del proceso de testing.
