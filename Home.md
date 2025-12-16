@@ -3,13 +3,11 @@
 
 # **## 📖Historia**
 
-2025/26
-
-Ingeniería del Software II
+2025/26 Ingeniería del Software II
 
 UCLM – Escuela Superior de Informática - Grupo BC5
 
-Pareja Mariam y Manuel
+Pareja 3: Mariam Tamayo Sánchez y Manuel Martín-Tembleque García-Serrano.
 
 # **🔗 Enlaces a Documentos (rama master)**
 A continuación se incluyen los enlaces directos a los elementos más relevantes del proceso de testing.
