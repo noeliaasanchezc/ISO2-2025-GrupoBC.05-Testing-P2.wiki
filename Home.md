@@ -46,8 +46,7 @@ Incluye la configuración de las herramientas de testing utilizadas:
 ### 🛠️ Evidencias de Mantenimiento del Proyecto
 Las pruebas de mantenimiento del proyecto se apoyan en los informes automáticos generados por Maven Site, ubicados en el directorio: [Mantenimiento](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/target/site)
 
-Desde el archivo [index](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/index.html)  
-Se accede de forma centralizada a todas las evidencias que permiten evaluar la mantenibilidad, calidad y estructura del código
+Desde el archivo [index](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/index.html) se accede de forma centralizada a todas las evidencias que permiten evaluar la mantenibilidad, calidad y estructura del código
 
 📊 Informes de mantenimiento más relevantes
 [Cobertura de código (JaCoCo)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/jacoco.xml)  
