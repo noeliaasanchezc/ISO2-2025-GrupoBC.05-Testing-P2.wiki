@@ -45,8 +45,7 @@ Implementación de las pruebas unitarias que validan el comportamiento de la cla
 Contiene todas las pruebas unitarias desarrolladas para el proyecto.
 
 ## **⚙️ Configuración del Testing**
-📄 Archivo de configuración Maven (pom.xml)  
-👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/pom.xml   
+📄 **[Archivo de configuración Maven (pom.xml)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/pom.xml)**   
 Incluye la configuración de las herramientas de testing utilizadas:
 Maven Surefire Plugin
 JaCoCo Maven Plugin
