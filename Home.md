@@ -34,8 +34,8 @@ Clase principal sobre la que se han diseñado y aplicado las pruebas unitarias.
  📄 **[Clase de pruebas unitarias (JUnit)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/src/test/java/com/tarifa/TarifaAereaTest.java)**    
 Implementación de las pruebas unitarias que validan el comportamiento de la clase principal.
 
- 📁 **[Directorio completo de tests](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/src/test/java/com/tarifa)**  
-Contiene todas las pruebas unitarias desarrolladas para el proyecto.
+ 📁 **[Directorio de tests](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/src/test/java/com/tarifa)**  
+Contiene las pruebas unitarias desarrolladas para el proyecto.
 
 ### ⚙️ Configuración del Testing
 📄 **[Archivo de configuración Maven (pom.xml)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/pom.xml)**   
