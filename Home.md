@@ -14,48 +14,41 @@ A continuación se incluyen los enlaces directos a los elementos más relevantes
 Todos los documentos y resultados se encuentran en la rama master del repositorio.
 
 ## **📊 Informe de Cobertura (JaCoCo)**
- Informe HTML de cobertura (principal)  
-👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/index.html   
+📁 **[Informe HTML de cobertura (pricipal)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/index.html)**   
 Informe visual generado por JaCoCo donde se puede comprobar la cobertura de líneas, métodos y ramas del código.
 
-## **📄 Informe XML de JaCoCo**
-👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/jacoco.xml  
+📄 **[Informe XML de JaCoCo](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/jacoco.xml  
 Archivo utilizado para análisis automático de la cobertura.
 
-## **📄 Informe CSV de JaCoCo**
-👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/jacoco.csv  
+📄 **[Informe CSV de JaCoCo](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/jacoco.csv)**  
 Resumen numérico de los resultados de cobertura obtenidos.
 
 ## **🧪 Resultados de las Pruebas Unitarias**
-###  Informes de ejecución (Maven Surefire)
-👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/target/surefire-reports  
+ 📁 **[Informes de ejecución (Maven Surefire)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/target/surefire-reports)**  
 Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado.
 
 ## 📁 Código Analizado y Probado
-### 📄Clase principal del sistema
-👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/src/main/java/com/tarifa/TarifaAerea.java  
+ 📄 **[Clase principal del sistema](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/src/main/java/com/tarifa/TarifaAerea.java)**  
 Clase principal sobre la que se han diseñado y aplicado las pruebas unitarias.
 
-### 📄 Clase de pruebas unitarias (JUnit)
-👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/src/test/java/com/tarifa/TarifaAereaTest.java   
+ 📄 **[Clase de pruebas unitarias (JUnit)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/src/test/java/com/tarifa/TarifaAereaTest.java)**    
 Implementación de las pruebas unitarias que validan el comportamiento de la clase principal.
 
-### 📁 Directorio completo de tests
-👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/src/test/java/com/tarifa  
+ 📁 **[Directorio completo de tests](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/src/test/java/com/tarifa)**  
 Contiene todas las pruebas unitarias desarrolladas para el proyecto.
 
-## **⚙️ Configuración del Testing**
+### ⚙️ Configuración del Testing
 📄 **[Archivo de configuración Maven (pom.xml)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/pom.xml)**   
 Incluye la configuración de las herramientas de testing utilizadas:
 Maven Surefire Plugin
 JaCoCo Maven Plugin
 
-# **📈 Análisis de Resultados**
+## 📈 Análisis de Resultados
 El informe de JaCoCo muestra un nivel adecuado de cobertura sobre las clases principales del proyecto, permitiendo verificar que los métodos más relevantes han sido correctamente probados.
 
 Las pruebas unitarias se han ejecutado sin errores, lo que indica un comportamiento correcto del sistema según los casos de prueba definidos.
 
-# **🧪 Parte Testing**
+## 🧪 Parte Testing
 En esta sección se recoge todo el trabajo relacionado con la verificación y validación del software desarrollado en la Práctica 3 de Ingeniería del Software II.
 
 Se han aplicado pruebas unitarias automáticas utilizando JUnit 5, junto con herramientas de análisis de cobertura (JaCoCo) y ejecución de pruebas (Maven Surefire), con el objetivo de garantizar la corrección del código y medir el grado de cobertura alcanzado.
