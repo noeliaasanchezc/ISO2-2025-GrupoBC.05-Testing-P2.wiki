@@ -29,8 +29,9 @@ Resumen numérico de los resultados de cobertura obtenidos.
  📁 **[Informes de ejecución (Maven Surefire)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/target/surefire-reports)**  
 Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado:
 <img width="1160" height="131" alt="image" src="https://github.com/user-attachments/assets/9e12f8eb-43c6-4447-b2b6-60e63a254213" />
-<img width="1600" height="751" alt="image" src="https://github.com/user-attachments/assets/cdcfc2f1-aea4-4549-a3b6-6997d179acd2" />
-<img width="1579" height="822" alt="image" src="https://github.com/user-attachments/assets/16c8afa8-d1fb-4389-8a79-40692307d1b3" />
+<img width="1899" height="415" alt="image" src="https://github.com/user-attachments/assets/aaedb4f7-c9ea-40e6-88b9-08de0cc957df" />
+<img width="1901" height="391" alt="image" src="https://github.com/user-attachments/assets/ce4eaa23-4e7e-407c-82d7-00d2212fcf7f" />
+<img width="1838" height="749" alt="image" src="https://github.com/user-attachments/assets/3e37fabc-2a62-4a50-a265-2b2294d7463b" />
 
 ## 📁 Código Analizado y Probado
  📄 **[Clase principal del sistema](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/src/main/java/com/tarifa/TarifaAerea.java)**  
