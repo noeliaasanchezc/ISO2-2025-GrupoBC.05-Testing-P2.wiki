@@ -15,9 +15,9 @@ Todos los documentos y resultados se encuentran en la rama master del repositori
 
 ## **📊 Informe de Cobertura (JaCoCo)**
 📄 **[Informe HTML de cobertura (pricipal)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/index.html)**   
+Informe visual generado por JaCoCo donde se puede comprobar la cobertura de líneas, métodos y ramas del código:
 ![jococo](https://github.com/user-attachments/assets/3bbfec9a-40fe-47f7-982e-5ee726e5754c)
 
-Informe visual generado por JaCoCo donde se puede comprobar la cobertura de líneas, métodos y ramas del código.
 
 📄 **[Informe XML de JaCoCo](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/jacoco.xml)**  
 Archivo utilizado para análisis automático de la cobertura.
@@ -27,10 +27,10 @@ Resumen numérico de los resultados de cobertura obtenidos.
 
 ## **🧪 Resultados de las Pruebas Unitarias**
  📁 **[Informes de ejecución (Maven Surefire)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/target/surefire-reports)**  
+Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado:
 <img width="989" height="123" alt="image" src="https://github.com/user-attachments/assets/f1bfcdde-c95e-4f2c-b80f-d7bcc101b847" />
 ![surfire1](https://github.com/user-attachments/assets/5e2cbe7a-bd90-46dc-bfbc-66e1fa4857ee)
 ![surfire2](https://github.com/user-attachments/assets/9547772f-8dd1-4f7f-9273-e33d2942ad95)
-Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado.
 
 ## 📁 Código Analizado y Probado
  📄 **[Clase principal del sistema](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/src/main/java/com/tarifa/TarifaAerea.java)**  
