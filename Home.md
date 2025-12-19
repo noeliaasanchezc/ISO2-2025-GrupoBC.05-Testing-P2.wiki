@@ -18,7 +18,6 @@ Todos los documentos y resultados se encuentran en la rama master del repositori
 Informe visual generado por JaCoCo donde se puede comprobar la cobertura de líneas, métodos y ramas del código:
 ![jococo](https://github.com/user-attachments/assets/2b622375-9bdd-4841-82ac-d551e44728c5)
 
-
 📄 **[Informe XML de JaCoCo](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/jacoco.xml)**  
 Archivo utilizado para análisis automático de la cobertura.
 
@@ -28,7 +27,9 @@ Resumen numérico de los resultados de cobertura obtenidos.
 ## **🧪 Resultados de las Pruebas Unitarias**
  📁 **[Informes de ejecución (Maven Surefire)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/target/surefire-reports)**  
 Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado:
-<img width="1160" height="111" alt="image" src="https://github.com/user-attachments/assets/9e12f8eb-43c6-4447-b2b6-60e63a254213" />
+<img width="1160" height="111" alt="image" src="https://github.com/user-attachments/assets/9e12f8eb-43c6-4447-b2b6-60e63a254213" />   
+
+Y lo siguiente aparece tras la aplicación de mantenimiento:  
 ![surefire1](https://github.com/user-attachments/assets/5f62586a-946b-4f36-a54f-4e1a942939e4)
 ![surfire2](https://github.com/user-attachments/assets/f3f8d7ef-88ed-4050-ae71-860bd25f04b8)
 
