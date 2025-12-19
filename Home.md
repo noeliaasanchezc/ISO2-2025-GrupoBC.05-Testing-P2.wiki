@@ -30,7 +30,7 @@ Resumen numérico de los resultados de cobertura obtenidos.
 Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado:
 <img width="1160" height="111" alt="image" src="https://github.com/user-attachments/assets/9e12f8eb-43c6-4447-b2b6-60e63a254213" />
 ![surefire1](https://github.com/user-attachments/assets/5f62586a-946b-4f36-a54f-4e1a942939e4)
-![surefire1](https://github.com/user-attachments/assets/8a367f4d-da72-45f0-91c0-e88a1138d640)
+![surfire2](https://github.com/user-attachments/assets/f3f8d7ef-88ed-4050-ae71-860bd25f04b8)
 
 ## 📁 Código Analizado y Probado
  📄 **[Clase principal del sistema](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/src/main/java/com/tarifa/TarifaAerea.java)**  
