@@ -27,6 +27,12 @@ Resumen numérico de los resultados de cobertura obtenidos.
 
 ## **🧪 Resultados de las Pruebas Unitarias**
  📁 **[Informes de ejecución (Maven Surefire)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/target/surefire-reports)**  
+**[Archivo HTML](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/surefire-reports/com.tarifa.TarifaAereaTest.txt)** 
+<img width="989" height="123" alt="image" src="https://github.com/user-attachments/assets/f1bfcdde-c95e-4f2c-b80f-d7bcc101b847" />
+<img width="1600" height="815" alt="image" src="https://github.com/user-attachments/assets/5248e94e-1747-4d96-9490-6a15e335c489" />
+<img width="1600" height="822" alt="image" src="https://github.com/user-attachments/assets/1b73124c-12d6-4920-96cd-1502721d7ec3" />
+
+
 Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado.
 
 ## 📁 Código Analizado y Probado
