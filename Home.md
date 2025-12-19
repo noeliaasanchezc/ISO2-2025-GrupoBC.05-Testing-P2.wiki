@@ -61,15 +61,12 @@ Permite comprobar la cobertura por clases y métodos, identificar código no cub
 Muestra los tests ejecutados y su estado, garantizando la estabilidad del sistema tras cambios.
 
 [Análisis estático del código](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/pmd.html)  
-📄 checkstyle.html · pmd.html · cpd.html · spotbugs.html  
 Detecta problemas de estilo, duplicación, malas prácticas y errores potenciales que afectan a la mantenibilidad.
 
 [Estructura del proyecto](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/plugins.html)  
-📄 project-info.html · dependencies.html · plugins.html  
 Facilita la comprensión del proyecto, sus dependencias y las herramientas configuradas.
 
-[Documentación y navegación del código](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/target/site/xref-test)  
-📁 apidocs/ · testapidocs/ · xref/ · xref-test/  
+[Documentación y navegación del código](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/tree/main/TarifaAerea/target/site/xref-test)   
 Proporciona documentación JavaDoc y navegación entre clases, apoyando el mantenimiento correctivo y evolutivo.
 
 ## 📈 Análisis de Resultados
