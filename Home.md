@@ -16,7 +16,7 @@ Todos los documentos y resultados se encuentran en la rama master del repositori
 ## **📊 Informe de Cobertura (JaCoCo)**
 📄 **[Informe HTML de cobertura (pricipal)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/index.html)**   
 Informe visual generado por JaCoCo donde se puede comprobar la cobertura de líneas, métodos y ramas del código:
-<img width="1172" height="194" alt="image" src="https://github.com/user-attachments/assets/f7ace8b2-e9c2-4221-a669-cfc35d163af9" />
+<img width="1184" height="218" alt="image" src="https://github.com/user-attachments/assets/bcbf88e6-84b0-46a7-92f9-c702bd30b9b4" />
 
 
 📄 **[Informe XML de JaCoCo](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P2/blob/main/TarifaAerea/target/site/jacoco/jacoco.xml)**  
